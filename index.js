@@ -63,4 +63,4 @@ function averageRateComponent(rate){
   ${listComponents(freelancers)}`;
  }
  render();
- console.log(listComponents(freelancers));
+ //console.log(listComponents(freelancers));
